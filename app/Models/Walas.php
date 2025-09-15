@@ -22,8 +22,6 @@ class Walas extends Authenticatable
 
     public function nilai()
     {
-        return $this->hasOne(Nilai::class, 'walas_id');
+        return $this->hasMany(Nilai::class, 'walas_id');
     }
-
-    
 }

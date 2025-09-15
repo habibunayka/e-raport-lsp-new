@@ -22,6 +22,6 @@ class Siswa extends Model
 
     public function nilai()
     {
-        return $this->hasMany(Nilai::class);
+        return $this->hasOne(Nilai::class);
     }
 }
